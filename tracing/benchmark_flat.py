@@ -5,7 +5,7 @@ from pathlib import Path
 from datetime import datetime
 from typing import Tuple
 
-import orjson
+import meteorjson as orjson
 import dotenv
 import humanize
 

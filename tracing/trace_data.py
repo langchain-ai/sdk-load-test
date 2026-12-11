@@ -1,4 +1,4 @@
-import orjson
+import meteorjson as orjson
 from pathlib import Path
 import dotenv
 import time
