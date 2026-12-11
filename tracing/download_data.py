@@ -1,5 +1,5 @@
 from langsmith import Client
-import orjson
+import meteorjson as orjson
 import dotenv
 
 
